@@ -221,3 +221,21 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Research datasets
+/data/
+
+# Model weights and local caches
+/models_cache/
+/.cache/
+
+# Credentials
+.env.*
+!.env.example
+
+# Local experiment artifacts
+/outputs/
+
+# Operating system files
+.DS_Store
+Thumbs.db
