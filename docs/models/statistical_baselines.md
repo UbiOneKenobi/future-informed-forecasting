@@ -18,6 +18,7 @@ From a mathematical standpoint we define the Seasonal Naïve model as:
 $$
 \hat{y}_{T+h|T}=y_{T+h-m(k+1)}
 $$
+
 where:
 
 - $T$ is the forecast origin.
@@ -41,6 +42,7 @@ $$
 \mathrm{AICc}=\mathrm{AIC}+
 \frac{2k(k+1)}{T-k-1}
 $$
+
 where:
 
 - $L$ is the maximized likelihood.
