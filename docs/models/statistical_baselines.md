@@ -22,7 +22,9 @@ AutoARIMA is a statistical forecasting algorithm that automatically selects the 
 From a mathematical standpoint we define the Seasonal Naïve model as:
 
 $$
+
 \hat{y}_{T+h|T}=y_{T+h-m(k+1)}
+
 $$
 where:
 
